@@ -22,24 +22,24 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 
 | Composant | Version | Licence |
 |---|---|---|
-| @babel/helper-string-parser | 7.29.14 | MIT |
+| @babel/helper-string-parser | 7.29.15 | MIT |
 | @babel/helper-validator-identifier | 7.29.7 | MIT |
-| @babel/parser | 7.29.14 | MIT |
-| @babel/types | 7.29.14 | MIT |
+| @babel/parser | 7.29.15 | MIT |
+| @babel/types | 7.29.15 | MIT |
 | @fontsource-variable/atkinson-hyperlegible-next | 5.3.0 | OFL-1.1 |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
 | @tauri-apps/api | 2.12.4 | Apache-2.0 OR MIT |
 | @tauri-apps/plugin-dialog | 2.8.4 | MIT OR Apache-2.0 |
-| @vue/compiler-core | 3.5.45 | MIT |
-| @vue/compiler-dom | 3.5.45 | MIT |
-| @vue/compiler-sfc | 3.5.45 | MIT |
-| @vue/compiler-ssr | 3.5.45 | MIT |
-| @vue/reactivity | 3.5.45 | MIT |
-| @vue/runtime-core | 3.5.45 | MIT |
-| @vue/runtime-dom | 3.5.45 | MIT |
-| @vue/server-renderer | 3.5.45 | MIT |
-| @vue/shared | 3.5.45 | MIT |
-| csstype | 3.2.3 | MIT |
+| @vue/compiler-core | 3.5.46 | MIT |
+| @vue/compiler-dom | 3.5.46 | MIT |
+| @vue/compiler-sfc | 3.5.46 | MIT |
+| @vue/compiler-ssr | 3.5.46 | MIT |
+| @vue/reactivity | 3.5.46 | MIT |
+| @vue/runtime-core | 3.5.46 | MIT |
+| @vue/runtime-dom | 3.5.46 | MIT |
+| @vue/server-renderer | 3.5.46 | MIT |
+| @vue/shared | 3.5.46 | MIT |
+| csstype | 3.2.4 | MIT |
 | entities | 7.0.1 | BSD-2-Clause |
 | estree-walker | 2.0.2 | MIT |
 | heic-to | 1.6.7 | LGPL-3.0 |
@@ -47,8 +47,8 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 | nanoid | 3.3.20 | MIT |
 | picocolors | 1.1.1 | ISC |
 | postcss | 8.5.32 | MIT |
-| source-map-js | 1.2.2 | BSD-3-Clause |
-| vue | 3.5.45 | MIT |
+| source-map-js | 1.2.4 | BSD-3-Clause |
+| vue | 3.5.46 | MIT |
 
 ## Crates Rust intégrées au programme
 
