@@ -28,7 +28,7 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 | @babel/types | 7.29.15 | MIT |
 | @fontsource-variable/atkinson-hyperlegible-next | 5.3.0 | OFL-1.1 |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
-| @tauri-apps/api | 2.12.4 | Apache-2.0 OR MIT |
+| @tauri-apps/api | 2.12.5 | Apache-2.0 OR MIT |
 | @tauri-apps/plugin-dialog | 2.8.4 | MIT OR Apache-2.0 |
 | @vue/compiler-core | 3.5.46 | MIT |
 | @vue/compiler-dom | 3.5.46 | MIT |
@@ -83,6 +83,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | bitflags | 1.3.2 | MIT/Apache-2.0 |
 | bitflags | 2.13.2 | MIT OR Apache-2.0 |
 | block-buffer | 0.10.4 | MIT OR Apache-2.0 |
+| block-buffer | 0.12.1 | MIT OR Apache-2.0 |
 | block-padding | 0.3.3 | MIT OR Apache-2.0 |
 | block2 | 0.6.2 | MIT |
 | blocking | 1.6.2 | Apache-2.0 OR MIT |
@@ -107,6 +108,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | cipher | 0.4.4 | MIT OR Apache-2.0 |
 | combine | 4.6.8 | MIT |
 | concurrent-queue | 2.5.0 | Apache-2.0 OR MIT |
+| const-oid | 0.10.3 | Apache-2.0 OR MIT |
 | cookie | 0.18.2 | MIT OR Apache-2.0 |
 | core-foundation | 0.10.1 | MIT OR Apache-2.0 |
 | core-foundation | 0.9.4 | MIT OR Apache-2.0 |
@@ -119,6 +121,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | crossbeam-channel | 0.5.17 | MIT OR Apache-2.0 |
 | crossbeam-utils | 0.8.23 | MIT OR Apache-2.0 |
 | crypto-common | 0.1.7 | MIT OR Apache-2.0 |
+| crypto-common | 0.2.2 | MIT OR Apache-2.0 |
 | cssparser | 0.37.0 | MPL-2.0 |
 | cssparser-macros | 0.7.1 | MPL-2.0 |
 | ctor | 1.0.13 | Apache-2.0 OR MIT |
@@ -134,6 +137,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | derive_more | 2.1.1 | MIT |
 | derive_more-impl | 2.1.1 | MIT |
 | digest | 0.10.7 | MIT OR Apache-2.0 |
+| digest | 0.11.3 | MIT OR Apache-2.0 |
 | dirs | 7.0.0 | MIT OR Apache-2.0 |
 | dirs-sys | 0.5.0 | MIT OR Apache-2.0 |
 | dispatch2 | 0.3.1 | Zlib OR Apache-2.0 OR MIT |
@@ -211,6 +215,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | http-body | 1.1.0 | MIT |
 | http-body-util | 0.1.5 | MIT |
 | httparse | 1.10.1 | MIT OR Apache-2.0 |
+| hybrid-array | 0.4.15 | MIT OR Apache-2.0 |
 | hyper | 1.11.1 | MIT |
 | hyper-util | 0.1.21 | MIT |
 | iana-time-zone | 0.1.65 | MIT OR Apache-2.0 |
@@ -383,6 +388,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | servo_arc | 0.4.3 | MIT OR Apache-2.0 |
 | sha1 | 0.10.6 | MIT OR Apache-2.0 |
 | sha2 | 0.10.9 | MIT OR Apache-2.0 |
+| sha2 | 0.11.2 | MIT OR Apache-2.0 |
 | signal-hook-registry | 1.4.8 | MIT OR Apache-2.0 |
 | simd-adler32 | 0.3.10 | MIT |
 | siphasher | 1.0.4 | MIT OR Apache-2.0 |
@@ -406,14 +412,14 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | synstructure | 0.14.0 | MIT |
 | tao | 0.37.1 | Apache-2.0 |
 | tao-macros | 0.1.4 | MIT OR Apache-2.0 |
-| tauri | 2.12.5 | Apache-2.0 OR MIT |
-| tauri-codegen | 2.7.4 | Apache-2.0 OR MIT |
-| tauri-macros | 2.7.4 | Apache-2.0 OR MIT |
+| tauri | 2.12.7 | Apache-2.0 OR MIT |
+| tauri-codegen | 2.7.6 | Apache-2.0 OR MIT |
+| tauri-macros | 2.7.6 | Apache-2.0 OR MIT |
 | tauri-plugin-dialog | 2.8.4 | Apache-2.0 OR MIT |
 | tauri-plugin-fs | 2.7.1 | Apache-2.0 OR MIT |
-| tauri-runtime | 2.12.2 | Apache-2.0 OR MIT |
-| tauri-runtime-wry | 2.12.3 | Apache-2.0 OR MIT |
-| tauri-utils | 2.10.2 | Apache-2.0 OR MIT |
+| tauri-runtime | 2.12.4 | Apache-2.0 OR MIT |
+| tauri-runtime-wry | 2.12.5 | Apache-2.0 OR MIT |
+| tauri-utils | 2.10.4 | Apache-2.0 OR MIT |
 | tempfile | 3.27.0 | MIT OR Apache-2.0 |
 | tendril | 0.5.1 | MIT OR Apache-2.0 |
 | thiserror | 1.0.69 | MIT OR Apache-2.0 |
