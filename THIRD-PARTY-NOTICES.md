@@ -46,7 +46,7 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 | magic-string | 0.30.21 | MIT |
 | nanoid | 3.3.20 | MIT |
 | picocolors | 1.1.1 | ISC |
-| postcss | 8.5.32 | MIT |
+| postcss | 8.5.34 | MIT |
 | source-map-js | 1.2.4 | BSD-3-Clause |
 | vue | 3.5.46 | MIT |
 
@@ -109,7 +109,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | combine | 4.6.8 | MIT |
 | concurrent-queue | 2.5.0 | Apache-2.0 OR MIT |
 | const-oid | 0.10.3 | Apache-2.0 OR MIT |
-| cookie | 0.18.2 | MIT OR Apache-2.0 |
+| cookie | 0.18.3 | MIT OR Apache-2.0 |
 | core-foundation | 0.10.1 | MIT OR Apache-2.0 |
 | core-foundation | 0.9.4 | MIT OR Apache-2.0 |
 | core-foundation-sys | 0.8.7 | MIT OR Apache-2.0 |
