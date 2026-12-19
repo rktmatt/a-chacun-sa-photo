@@ -7,7 +7,7 @@ import { ask, open, save } from "@tauri-apps/plugin-dialog";
 import iconUrl from "../src-tauri/icons/icon.png";
 import { version } from "../package.json";
 import thirdPartyNotices from "../THIRD-PARTY-NOTICES.md?raw";
-import { type Child, type Handle, type Tag, UNKNOWN_ID, MIN_TAG_SIZE, clamp, cleanFolderName, decodeText, editBox, exportFolderName, exportJobs, findChild, forgetTags, isMaskedFor, jpegName, maskEllipse, parseNames } from "./logic";
+import { type Child, type Handle, type Tag, UNKNOWN_ID, MIN_TAG_SIZE, clamp, cleanFolderName, decodeText, editBox, exportFolderName, exportJobs, findChild, forgetTags, frenchDate, isMaskedFor, isOutdated, jpegName, maskEllipse, parseBuildDate, parseNames, RELEASES_URL } from "./logic";
 
 type Photo = { id: string; name: string; file: File; url: string; tags: Tag[] };
 
@@ -57,6 +57,10 @@ const photoCount = (id: number) => photos.value.filter((photo) => photo.tags.som
 const taggedPhotos = computed(() => photos.value.filter((photo) => photo.tags.length).length);
 const tagSignature = computed(() => JSON.stringify(photos.value.map((photo) => [photo.id, photo.tags])));
 const exportedSignature = ref("");
+// Aucune vérification en ligne : seule l'ancienneté de la version, d'après l'horloge, est signalée.
+const buildDate = parseBuildDate(__BUILD_DATE__);
+const buildDateText = buildDate ? frenchDate(buildDate) : "";
+const outdated = isOutdated(__BUILD_DATE__, new Date());
 const hasUnexportedWork = computed(() => taggedPhotos.value > 0 && tagSignature.value !== exportedSignature.value);
 const imgStyle = computed(() => zoom.value > 1 ? { width: `${baseWidth.value * zoom.value}px`, maxWidth: "none", maxHeight: "none" } : undefined);
 watch(selected, () => { zoom.value = 1; });
@@ -494,7 +498,7 @@ onBeforeUnmount(() => { window.removeEventListener("keydown", onKey); unlistenCl
       <a v-else href="#contenu" @click.prevent="focusOn('#contenu')">Aller au contenu</a>
     </nav>
     <header class="topbar">
-      <div class="brand"><img :src="iconUrl" alt="" /><div><h1>À chacun sa photo</h1><p>Préparez les photos à remettre aux familles.</p></div></div>
+      <div class="brand"><img :src="iconUrl" alt="" /><div><h1>À chacun sa photo</h1><p>Préparez les photos à remettre aux familles.</p><p v-if="outdated" class="update-hint">Cette version date de plus d’un an : une version plus récente existe peut-être (voir « À propos »).</p></div></div>
       <div class="actions">
         <template v-if="unlocked">
         <button id="ajouter-photos" type="button" :class="photos.length ? 'secondary' : 'primary'" :disabled="working" @click="photoInput?.click()">Ajouter des photos</button>
@@ -677,7 +681,8 @@ onBeforeUnmount(() => { window.removeEventListener("keydown", onKey); unlistenCl
         <li>Sur un cadre : flèches pour le déplacer, <kbd>Maj</kbd> + flèches pour le redimensionner, <kbd>Suppr</kbd> pour le retirer.</li>
       </ul>
       <h3>Mises à jour</h3>
-      <p>L’application ne se met jamais à jour toute seule (elle ne se connecte pas à Internet). Consultez de temps en temps la page où vous l’avez téléchargée pour installer la dernière version.</p>
+      <p v-if="buildDateText">Cette version a été publiée le {{ buildDateText }}.<template v-if="outdated"> <strong>Elle a plus d’un an</strong> : une version plus récente existe peut-être.</template></p>
+      <p>L’application ne se met jamais à jour toute seule et ne vérifie pas s’il existe une nouvelle version (elle ne se connecte pas à Internet). Consultez de temps en temps la page où vous l’avez téléchargée, par exemple <span class="url">{{ RELEASES_URL }}</span>, pour installer la dernière version. Votre liste d’élèves est conservée lors de la mise à jour.</p>
       <h3>Licence</h3>
       <p>Logiciel libre distribué sous licence EUPL-1.2 (licence publique de l’Union européenne). Vous pouvez l’utiliser, l’étudier, le modifier et le redistribuer.</p>
       <details>

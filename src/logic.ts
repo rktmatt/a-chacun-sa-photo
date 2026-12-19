@@ -87,3 +87,26 @@ export function exportFolderName(date: Date) {
   const two = (value: number) => String(value).padStart(2, "0");
   return `Photos du ${two(date.getDate())}-${two(date.getMonth() + 1)}-${date.getFullYear()} à ${two(date.getHours())}h${two(date.getMinutes())}`;
 }
+
+// Mises à jour sans Internet : l'application ne peut pas savoir qu'une version plus récente existe.
+// On se contente de signaler une version compilée il y a plus d'un an, d'après l'horloge de l'ordinateur.
+export const RELEASES_URL = "https://github.com/rktmatt/a-chacun-sa-photo/releases";
+export const OUTDATED_AFTER_DAYS = 365;
+
+/** Date AAAA-MM-JJ → Date locale à minuit, ou null si invalide. */
+export function parseBuildDate(value: string) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!match) return null;
+  const date = new Date(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+  return Number.isNaN(date.getTime()) || date.getMonth() !== Number(match[2]) - 1 ? null : date;
+}
+
+export function isOutdated(buildDate: string, now: Date, maxDays = OUTDATED_AFTER_DAYS) {
+  const built = parseBuildDate(buildDate);
+  return built !== null && now.getTime() - built.getTime() > maxDays * 86_400_000;
+}
+
+export function frenchDate(date: Date) {
+  const months = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+  return `${date.getDate() === 1 ? "1er" : date.getDate()} ${months[date.getMonth()]} ${date.getFullYear()}`;
+}

@@ -65,3 +65,11 @@ Une fois les photos remises aux familles (par l’ENT, une clé USB…), **suppr
   Sur l’autre ordinateur, **Restaurer** avec la même phrase de passe.
 - **Gérer la classe › Nouvelle année : effacer la classe** : supprime tous les élèves et leurs accords. À faire en fin
   d’année scolaire.
+
+## 7. Mettre à jour l’application
+
+L’application ne se connecte jamais à Internet : elle ne se met pas à jour toute seule et ne peut pas savoir qu’une
+nouvelle version existe. **À propos** indique la date de publication de votre version ; si elle a plus d’un an, un
+rappel s’affiche sous le titre. Téléchargez alors la dernière version sur
+<https://github.com/rktmatt/a-chacun-sa-photo/releases> (ou là où vous l’aviez obtenue) et installez-la par-dessus :
+votre liste d’élèves est conservée.
