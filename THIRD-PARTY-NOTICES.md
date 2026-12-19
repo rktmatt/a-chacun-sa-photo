@@ -22,23 +22,23 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 
 | Composant | Version | Licence |
 |---|---|---|
-| @babel/helper-string-parser | 7.29.15 | MIT |
-| @babel/helper-validator-identifier | 7.29.7 | MIT |
-| @babel/parser | 7.29.15 | MIT |
-| @babel/types | 7.29.15 | MIT |
-| @fontsource-variable/atkinson-hyperlegible-next | 5.3.0 | OFL-1.1 |
+| @babel/helper-string-parser | 7.29.17 | MIT |
+| @babel/helper-validator-identifier | 7.29.17 | MIT |
+| @babel/parser | 7.29.19 | MIT |
+| @babel/types | 7.29.18 | MIT |
+| @fontsource-variable/atkinson-hyperlegible-next | 5.3.1 | OFL-1.1 |
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
 | @tauri-apps/api | 2.13.0 | Apache-2.0 OR MIT |
 | @tauri-apps/plugin-dialog | 2.9.0 | MIT OR Apache-2.0 |
-| @vue/compiler-core | 3.5.46 | MIT |
-| @vue/compiler-dom | 3.5.46 | MIT |
-| @vue/compiler-sfc | 3.5.46 | MIT |
-| @vue/compiler-ssr | 3.5.46 | MIT |
-| @vue/reactivity | 3.5.46 | MIT |
-| @vue/runtime-core | 3.5.46 | MIT |
-| @vue/runtime-dom | 3.5.46 | MIT |
-| @vue/server-renderer | 3.5.46 | MIT |
-| @vue/shared | 3.5.46 | MIT |
+| @vue/compiler-core | 3.5.47 | MIT |
+| @vue/compiler-dom | 3.5.47 | MIT |
+| @vue/compiler-sfc | 3.5.47 | MIT |
+| @vue/compiler-ssr | 3.5.47 | MIT |
+| @vue/reactivity | 3.5.47 | MIT |
+| @vue/runtime-core | 3.5.47 | MIT |
+| @vue/runtime-dom | 3.5.47 | MIT |
+| @vue/server-renderer | 3.5.47 | MIT |
+| @vue/shared | 3.5.47 | MIT |
 | csstype | 3.2.4 | MIT |
 | entities | 7.0.1 | BSD-2-Clause |
 | estree-walker | 2.0.2 | MIT |
@@ -46,9 +46,9 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 | magic-string | 0.30.21 | MIT |
 | nanoid | 3.3.20 | MIT |
 | picocolors | 1.1.1 | ISC |
-| postcss | 8.5.32 | MIT |
-| source-map-js | 1.2.4 | BSD-3-Clause |
-| vue | 3.5.46 | MIT |
+| postcss | 8.5.35 | MIT |
+| source-map-js | 1.3.0 | BSD-3-Clause |
+| vue | 3.5.47 | MIT |
 
 ## Crates Rust intégrées au programme
 
@@ -103,7 +103,7 @@ Liste pour toutes les plateformes (Windows, macOS, Linux) ; chaque installateur 
 | combine | 4.6.8 | MIT |
 | concurrent-queue | 2.5.0 | Apache-2.0 OR MIT |
 | const-oid | 0.10.3 | Apache-2.0 OR MIT |
-| cookie | 0.18.2 | MIT OR Apache-2.0 |
+| cookie | 0.18.3 | MIT OR Apache-2.0 |
 | core-foundation | 0.10.1 | MIT OR Apache-2.0 |
 | core-foundation | 0.9.4 | MIT OR Apache-2.0 |
 | core-foundation-sys | 0.8.7 | MIT OR Apache-2.0 |
