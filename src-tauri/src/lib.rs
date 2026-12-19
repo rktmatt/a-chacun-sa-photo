@@ -165,7 +165,7 @@ fn list_children(db: State<RosterDb>) -> Result<Vec<Child>, String> {
 
 fn db_error(error: rusqlite::Error) -> String {
     match error {
-        rusqlite::Error::SqliteFailure(e, _) if e.extended_code == rusqlite::ffi::SQLITE_CONSTRAINT_UNIQUE =>
+        rusqlite::Error::SqliteFailure(e, _) if e.extended_code.get() == rusqlite::ffi::SQLITE_CONSTRAINT_UNIQUE =>
             "Un élève porte déjà ce nom.".into(),
         _ => "La classe n'a pas pu être enregistrée.".into(),
     }
@@ -406,6 +406,19 @@ mod tests {
         assert!(plain.query_row("SELECT count(*) FROM children", [], |r| r.get::<_, i64>(0)).is_err());
         // Windows refuse de supprimer un fichier encore ouvert.
         drop((source, target, plain));
+        fs::remove_dir_all(dir).unwrap();
+    }
+
+    #[test]
+    fn duplicate_name_gives_french_error() {
+        let dir = scratch("duplicate");
+        let conn = roster(&dir.join("roster.sqlite"), "device-key");
+        conn.execute("INSERT INTO children (name, allows_distribution) VALUES ('Léa', 0)", []).unwrap();
+        let error = conn.execute("INSERT INTO children (name, allows_distribution) VALUES ('léa', 1)", []).unwrap_err();
+        assert_eq!(db_error(error), "Un élève porte déjà ce nom.");
+        let error = conn.execute("INSERT INTO children (name, allows_distribution) VALUES ('Tom', 2)", []).unwrap_err();
+        assert_eq!(db_error(error), "La classe n'a pas pu être enregistrée.");
+        drop(conn);
         fs::remove_dir_all(dir).unwrap();
     }
 
