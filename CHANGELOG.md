@@ -7,6 +7,8 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Ver
 ### Ajouté
 - Repli par phrase de passe quand l’ordinateur n’a pas de coffre-fort (fréquent sous Linux), avec explications pas à pas.
 - Écran « À propos » : version, fonctionnement hors ligne, raccourcis clavier, licences des composants tiers.
+- Date de publication de la version dans « À propos » et, si elle a plus d’un an (d’après l’horloge de l’ordinateur,
+  sans connexion à Internet), un rappel discret sous le titre invitant à chercher une version plus récente.
 - Dessin des cadres au clavier (Entrée, flèches, Maj + flèches, Suppr) pour l’accessibilité.
 - « Visage inconnu » : cadre toujours flouté, pour un enfant hors de la classe.
 - Modification et suppression d’un élève ; effacement de la classe en fin d’année.

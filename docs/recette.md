@@ -145,7 +145,9 @@ env -u DBUS_SESSION_BUS_ADDRESS ./a-chacun-sa-photo.AppImage
   « Rester » annule la fermeture. Juste après un export, la fenêtre se ferme sans question.
 - [ ] « Effacer la session » vide la liste des photos.
 - [ ] « Nouvelle année : effacer la classe » efface tous les élèves après confirmation.
-- [ ] « À propos » affiche le bon numéro de version et la liste des licences.
+- [ ] « À propos » affiche le bon numéro de version, la date de publication et la liste des licences.
+- [ ] En avançant l’horloge de l’ordinateur de plus d’un an, le rappel « Cette version date de plus d’un an… » apparaît
+  sous le titre et dans « À propos » (remettre l’horloge à l’heure ensuite).
 
 ## Compte rendu
 

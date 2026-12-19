@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   type Child, type Tag, MASK_PADDING, MIN_TAG_SIZE, UNKNOWN_ID, cleanFolderName, decodeText, editBox, exportFolderName,
-  exportJobs, findChild, forgetTags, isMaskedFor, jpegName, maskEllipse, parseNames,
+  exportJobs, findChild, forgetTags, frenchDate, isMaskedFor, isOutdated, jpegName, maskEllipse, parseBuildDate, parseNames,
 } from "./logic";
 
 const alice: Child = { id: 1, name: "Alice", allowsDistribution: false };
@@ -178,5 +178,30 @@ describe("noms de fichiers et de dossiers d'export", () => {
   });
   it("date le dossier d'export au format JJ-MM-AAAA à HHhMM", () => {
     expect(exportFolderName(new Date(2026, 8, 5, 9, 7))).toBe("Photos du 05-09-2026 à 09h07");
+  });
+});
+
+describe("isOutdated : signaler une version ancienne sans Internet", () => {
+  it("ne signale rien pendant un an", () => {
+    expect(isOutdated("2026-01-15", new Date(2026, 0, 15))).toBe(false);
+    expect(isOutdated("2026-01-15", new Date(2027, 0, 14))).toBe(false);
+  });
+  it("signale une version de plus d'un an", () => {
+    expect(isOutdated("2026-01-15", new Date(2027, 0, 17))).toBe(true);
+  });
+  it("ne signale rien si l'horloge est antérieure à la compilation", () => {
+    expect(isOutdated("2026-01-15", new Date(2020, 0, 1))).toBe(false);
+  });
+  it("ignore une date de compilation invalide", () => {
+    expect(isOutdated("", new Date(2030, 0, 1))).toBe(false);
+    expect(isOutdated("2026-02-30", new Date(2030, 0, 1))).toBe(false);
+    expect(parseBuildDate("26-01-15")).toBeNull();
+  });
+});
+
+describe("frenchDate", () => {
+  it("écrit la date en toutes lettres", () => {
+    expect(frenchDate(new Date(2026, 11, 19))).toBe("19 décembre 2026");
+    expect(frenchDate(new Date(2026, 7, 1))).toBe("1er août 2026");
   });
 });
