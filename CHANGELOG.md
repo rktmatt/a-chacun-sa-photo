@@ -48,6 +48,8 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Ver
 - Chaque export crée un nouveau dossier daté et n’écrase jamais un fichier existant.
 - Tous les messages d’erreur sont en français.
 - Identifiant de l’application : `fr.achacunsaphoto`.
+- Développement : pnpm remplace npm (version fixée par `packageManager`, `pnpm-lock.yaml`), y compris dans la CI
+  GitHub et GitLab ; la liste des licences tierces est générée à partir de l’arbre pnpm (contenu inchangé).
 
 ### Corrigé
 - Paquets Linux (.deb, .rpm) : nom de paquet en ASCII (`a-chacun-sa-photo`), le « à » initial les rendait

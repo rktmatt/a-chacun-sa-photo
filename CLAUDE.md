@@ -11,12 +11,12 @@ Stack: Tauri 2 (Rust backend) + Vue 3 `<script setup>` + Vite + TypeScript. No N
 ## Commands
 
 ```sh
-npm install
-npm run tauri dev        # full app (starts Vite on 127.0.0.1:1420, strictPort)
-npm run build            # vue-tsc type check + Vite build into dist/
-npm run tauri build      # release installer for the current platform
-npx vue-tsc --noEmit     # type check frontend only
-npm test                 # Vitest: pure frontend rules in src/logic.test.ts
+pnpm install             # pnpm version pinned by "packageManager"; lockfile is pnpm-lock.yaml
+pnpm tauri dev           # full app (starts Vite on 127.0.0.1:1420, strictPort)
+pnpm run build           # vue-tsc type check + Vite build into dist/
+pnpm tauri build         # release installer for the current platform
+pnpm exec vue-tsc --noEmit # type check frontend only
+pnpm test                # Vitest: pure frontend rules in src/logic.test.ts
 cd src-tauri && cargo check    # / cargo clippy for the Rust side
 cd src-tauri && cargo test     # Rust tests (backup/restore, passphrase roster, export no-overwrite)
 node scripts/third-party-notices.mjs   # regenerate THIRD-PARTY-NOTICES.md after any dependency change (CI checks it)

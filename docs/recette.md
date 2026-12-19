@@ -1,7 +1,7 @@
 # Recette avant publication
 
 Liste de vérifications manuelles à dérouler **avant chaque version publiée**, sur chaque système visé (Windows, macOS,
-Linux). Elle complète les tests automatiques (`npm test` pour les règles de l’interface, `cargo test` pour la liste
+Linux). Elle complète les tests automatiques (`pnpm test` pour les règles de l’interface, `cargo test` pour la liste
 chiffrée et l’export), qui ne couvrent ni l’installateur, ni la vue web réelle, ni le rendu des photos.
 
 **Jamais de vraies photos d’élèves ni de vrais noms.** Utilisez des photos d’adultes consentants ou libres de droits, et

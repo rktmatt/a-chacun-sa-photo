@@ -3,7 +3,7 @@
   "productName": "À chacun sa photo",
   "version": "../package.json",
   "identifier": "fr.achacunsaphoto",
-  "build": { "frontendDist": "../dist", "devUrl": "http://127.0.0.1:1420", "beforeDevCommand": "npm run dev", "beforeBuildCommand": "npm run build" },
+  "build": { "frontendDist": "../dist", "devUrl": "http://127.0.0.1:1420", "beforeDevCommand": "pnpm run dev", "beforeBuildCommand": "pnpm run build" },
   "app": {
     "windows": [{ "label": "main", "title": "À chacun sa photo", "width": 1180, "height": 800, "minWidth": 640, "minHeight": 560, "resizable": true, "zoomHotkeysEnabled": true }],
     "security": {

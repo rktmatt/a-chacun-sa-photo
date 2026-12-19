@@ -6,6 +6,7 @@
 #   node scripts/third-party-notices.mjs (la CI le vérifie).
 # - Délai de 7 jours avant de proposer une nouvelle version (limite le risque de paquet compromis).
 #   Les mises à jour de sécurité ne sont pas concernées par ce délai.
+# - Le gestionnaire est pnpm : l’écosystème « npm » de Dependabot met à jour pnpm-lock.yaml.
 version: 2
 updates:
   - package-ecosystem: "npm"
