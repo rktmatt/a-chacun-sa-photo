@@ -5,11 +5,21 @@ import { readFileSync, writeFileSync } from "node:fs";
 
 const root = new URL("..", import.meta.url).pathname;
 
-// Dépendances npm de production (hors outils de build), d'après package-lock.json.
-const lock = JSON.parse(readFileSync(`${root}package-lock.json`, "utf8"));
-const npm = Object.entries(lock.packages)
-  .filter(([path, info]) => path && !info.dev && !info.devOptional)
-  .map(([path, info]) => ({ name: path.replace(/^.*node_modules\//, ""), version: info.version, license: info.license ?? "voir le paquet" }));
+// Dépendances npm de production (hors outils de build), d'après l'arbre installé par pnpm
+// (pnpm-lock.yaml) ; la licence est lue dans le package.json de chaque paquet.
+const tree = JSON.parse(execFileSync("pnpm", ["list", "--prod", "--json", "--depth", "Infinity"], { cwd: root, maxBuffer: 64 << 20, shell: process.platform === "win32" }));
+const found = new Map();
+const visit = (deps = {}) => {
+  for (const [name, info] of Object.entries(deps)) {
+    const key = `${name}@${info.version}`;
+    if (found.has(key)) continue;
+    const { license } = JSON.parse(readFileSync(`${info.path}/package.json`, "utf8"));
+    found.set(key, { name, version: info.version, license: license ?? "voir le paquet" });
+    visit(info.dependencies);
+  }
+};
+for (const project of tree) visit(project.dependencies);
+const npm = [...found.values()];
 
 // Dépendances Rust normales (toutes plateformes), d'après le graphe résolu par Cargo.
 const metadata = JSON.parse(execFileSync("cargo", ["metadata", "--format-version", "1", "--locked"], { cwd: `${root}src-tauri`, maxBuffer: 64 << 20 }));

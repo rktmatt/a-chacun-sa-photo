@@ -22,8 +22,8 @@ Le détail de l’architecture est dans [CLAUDE.md](CLAUDE.md).
 ## Avant de proposer une modification
 
 ```sh
-npm run build                         # types + construction de l’interface
-npm test                              # règles de l’interface (floutage, export, import)
+pnpm run build                        # types + construction de l’interface
+pnpm test                             # règles de l’interface (floutage, export, import)
 cd src-tauri && cargo clippy --all-targets && cargo test
 ```
 

@@ -50,14 +50,15 @@ de connexion.
 
 ## Développement
 
-Prérequis : Node.js récent, Rust, et les [prérequis Tauri](https://tauri.app/start/prerequisites/) de votre système.
+Prérequis : Node.js 22 ou plus, [pnpm](https://pnpm.io/fr/) (version fixée dans `package.json`, activable par
+`corepack enable`), Rust, et les [prérequis Tauri](https://tauri.app/start/prerequisites/) de votre système.
 
 ```sh
-npm install
-npm run tauri dev        # application complète
-npm run build            # vérification des types + construction de l’interface
-npm run tauri build      # installateur pour le système courant
-npm test                 # tests des règles de l’interface (floutage, export, import)
+pnpm install
+pnpm tauri dev           # application complète
+pnpm run build           # vérification des types + construction de l’interface
+pnpm tauri build         # installateur pour le système courant
+pnpm test                # tests des règles de l’interface (floutage, export, import)
 cd src-tauri && cargo test
 ```
 

@@ -1,6 +1,7 @@
 {
   "name": "a-chacun-sa-photo",
   "private": true,
+  "packageManager": "pnpm@12.26.0",
   "version": "0.1.0",
   "license": "EUPL-1.2",
   "type": "module",
