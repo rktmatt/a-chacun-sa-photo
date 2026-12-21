@@ -206,16 +206,16 @@ importers:
         version: 2.13.0
       '@vitejs/plugin-vue':
         specifier: ^6.1.1
-        version: 6.1.1(vite@8.4.2)(vue@3.5.47(typescript@5.9.3))
+        version: 6.1.1(vite@8.4.3)(vue@3.5.47(typescript@5.9.3))
       typescript:
         specifier: ^5.7.0
         version: 5.9.3
       vite:
-        specifier: ^8.4.2
-        version: 8.4.2
+        specifier: ^8.4.3
+        version: 8.4.3
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(vite@8.4.2)
+        version: 5.1.2(vite@8.4.3)
       vue-tsc:
         specifier: ^3.4.1
         version: 3.4.1(typescript@5.9.3)
@@ -716,8 +716,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -977,20 +977,20 @@ snapshots:
 
   '@types/estree@1.0.11': {}
 
-  '@vitejs/plugin-vue@6.1.1(vite@8.4.2)(vue@3.5.47(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.3)(vue@3.5.47(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.2
+      vite: 8.4.3
       vue: 3.5.47(typescript@5.9.3)
 
-  '@vitest/mocker@5.1.2(vite@8.4.2)':
+  '@vitest/mocker@5.1.2(vite@8.4.3)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.0
     optionalDependencies:
-      vite: 8.4.2
+      vite: 8.4.3
 
   '@vitest/spy@5.1.2': {}
 
@@ -1228,7 +1228,7 @@ snapshots:
 
   typescript@5.9.3: {}
 
-  vite@8.4.2:
+  vite@8.4.3:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -1239,10 +1239,10 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(vite@8.4.2):
+  vitest@5.1.2(vite@8.4.3):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2)
+      '@vitest/mocker': 5.1.2(vite@8.4.3)
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -1253,7 +1253,7 @@ snapshots:
       tinybench: 6.2.3
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.2
+      vite: 8.4.3
       why-is-node-running: 3.2.1
     transitivePeerDependencies:
       - msw
