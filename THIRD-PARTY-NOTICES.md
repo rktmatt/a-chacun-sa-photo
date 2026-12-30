@@ -30,15 +30,15 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 | @jridgewell/sourcemap-codec | 1.6.0 | MIT |
 | @tauri-apps/api | 2.13.0 | Apache-2.0 OR MIT |
 | @tauri-apps/plugin-dialog | 2.9.0 | MIT OR Apache-2.0 |
-| @vue/compiler-core | 3.5.47 | MIT |
-| @vue/compiler-dom | 3.5.47 | MIT |
-| @vue/compiler-sfc | 3.5.47 | MIT |
-| @vue/compiler-ssr | 3.5.47 | MIT |
-| @vue/reactivity | 3.5.47 | MIT |
-| @vue/runtime-core | 3.5.47 | MIT |
-| @vue/runtime-dom | 3.5.47 | MIT |
-| @vue/server-renderer | 3.5.47 | MIT |
-| @vue/shared | 3.5.47 | MIT |
+| @vue/compiler-core | 3.5.48 | MIT |
+| @vue/compiler-dom | 3.5.48 | MIT |
+| @vue/compiler-sfc | 3.5.48 | MIT |
+| @vue/compiler-ssr | 3.5.48 | MIT |
+| @vue/reactivity | 3.5.48 | MIT |
+| @vue/runtime-core | 3.5.48 | MIT |
+| @vue/runtime-dom | 3.5.48 | MIT |
+| @vue/server-renderer | 3.5.48 | MIT |
+| @vue/shared | 3.5.48 | MIT |
 | csstype | 3.2.4 | MIT |
 | entities | 7.0.1 | BSD-2-Clause |
 | estree-walker | 2.0.2 | MIT |
@@ -48,7 +48,7 @@ reconstruisant l’application depuis ses sources (voir `README.md`).
 | picocolors | 1.1.1 | ISC |
 | postcss | 8.5.35 | MIT |
 | source-map-js | 1.3.0 | BSD-3-Clause |
-| vue | 3.5.47 | MIT |
+| vue | 3.5.48 | MIT |
 
 ## Crates Rust intégrées au programme
 
